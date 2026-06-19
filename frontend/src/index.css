@@ -1,0 +1,72 @@
+﻿@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&display=swap');
+
+@theme {
+  --font-space: "Space Grotesk", sans-serif;
+  --text-title-custom: 24px;
+}
+
+@theme {
+  --font-mono-custom: "JetBrains Mono", monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-space), system-ui, sans-serif;
+  background: #020617;
+  color: #fff;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button:focus,
+input:focus,
+textarea:focus {
+  outline: none;
+}
+
+.GroteskTitle {
+  font-family: var(--font-space);
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.0;
+}
+
+.CustomCode {
+  font-family: var(--font-mono-custom);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.CustomCode1 {
+  font-family: var(--font-mono-custom);
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.CustomCode2 {
+  font-family: var(--font-mono-custom);
+  font-size: 35px;
+  font-weight: 400;
+  line-height: 1.7;
+}
